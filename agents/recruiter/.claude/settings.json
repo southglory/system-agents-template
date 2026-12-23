@@ -12,7 +12,7 @@
       "Skill"
     ],
     "deny": [],
-    "defaultMode": "bypassPermissions"
+    "defaultMode": "default"
   },
   "hooks": {
     "PreToolUse": [

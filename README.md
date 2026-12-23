@@ -353,6 +353,7 @@ Bob   : Nothing to do.
 3. **Indirect Mutation** — board.yaml changes only through chat messages
 4. **Conflict Prevention** — Agents are append-only, only bot writes board.yaml
 5. **Independent Execution** — Each agent works without depending on others
+6. **Opt-in Permission Bypass** — Agent settings ask for approval by default; skip approvals only when you choose to (`claude --permission-mode bypassPermissions`, or that agent's git-ignored `.claude/settings.local.json`)
 
 ## Support
 

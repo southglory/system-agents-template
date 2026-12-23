@@ -313,6 +313,7 @@ Bob   : 할 일 없습니다.
 3. **간접 변경** — board.yaml은 채팅 메시지를 통해서만 변경
 4. **충돌 방지** — 에이전트는 append-only, 봇만 board.yaml 쓰기
 5. **독립 실행** — 각 에이전트는 다른 에이전트 없이도 동작
+6. **권한 우회는 켜야만** — 에이전트 설정은 묻는 모드가 기본, 우회는 직접 켤 때만(`claude --permission-mode bypassPermissions` 또는 git 에 안 올리는 그 에이전트의 `.claude/settings.local.json`)
 
 ## 응원
 

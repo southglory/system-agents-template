@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# 에이전트별 개인 권한(예: 우회를 켤 때) — 공개 템플릿에 올리지 않는다
+agents/*/.claude/settings.local.json
